@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Surprise for Riyan Naseer</title>
+<style>
+:root{--gold:#dfbd78;--cream:#f8f0df;--muted:#c2b8a7;--bg:#090a0d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 10%,#73521e30,transparent 50%),linear-gradient(135deg,#ffffff05 1px,transparent 1px);background-size:auto,44px 44px}
+.top{position:fixed;top:0;left:0;right:0;z-index:5;padding:15px 6%;display:flex;justify-content:space-between;background:#090a0de8;border-bottom:1px solid #dfbd7830;color:var(--gold);font:10px Arial;letter-spacing:2px}
+.progress{position:fixed;top:43px;left:0;height:2px;background:var(--gold);width:0;z-index:6;transition:.4s}
+main{max-width:950px;margin:auto;padding:95px 22px 45px;min-height:100vh;display:grid;place-items:center}
+.page{display:none;width:100%;animation:fade .55s ease}.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.center{text-align:center}.seal{width:92px;height:92px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin:0 auto 25px;color:var(--gold);font-size:38px;box-shadow:0 0 45px #dfbd7825}
+.kicker,.eyebrow{font:10px Arial;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+h1{font-size:clamp(48px,10vw,100px);line-height:.95;margin:22px 0 18px;font-weight:normal;letter-spacing:-3px}h1 span,h2 em{color:var(--gold);font-style:italic}
+h2{font-size:clamp(35px,6vw,58px);font-weight:normal;margin:14px 0 20px}
+p{font:15px/1.85 Arial;color:var(--muted);max-width:720px;margin:12px auto}
+.sub{font:12px/2 Arial;letter-spacing:2px;color:var(--muted)}
+.btn{border:1px solid var(--gold);color:var(--gold);background:transparent;padding:15px 23px;letter-spacing:2px;font:11px Arial;cursor:pointer;margin:22px 7px 0;transition:.25s}.btn:hover{background:var(--gold);color:#111}.btn.secondary{border-color:#777;color:#bbb}
+.card{border:1px solid #dfbd7855;padding:25px;background:linear-gradient(145deg,#19160f,#0d0e10);margin:25px auto;max-width:760px}
+.charges{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin:25px auto;max-width:760px}.charge{border:1px solid #ffffff24;padding:18px;background:#ffffff05;text-align:left}.charge b{color:var(--gold);font:10px Arial;letter-spacing:2px}.charge p{margin:9px 0 0;font-size:14px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:25px auto;max-width:850px}.media{border:1px solid #dfbd7860;background:#111;padding:8px}.media img,.media video{display:block;width:100%;height:360px;object-fit:contain;background:#000}.media figcaption{font:10px Arial;letter-spacing:1px;color:var(--gold);padding:10px 3px 3px}
+.email{max-width:680px;margin:25px auto;background:#f4eee2;color:#27231c;text-align:left;padding:25px;border-radius:4px;box-shadow:0 15px 60px #0008;font-family:Arial}.email .line{border-bottom:1px solid #d8cdbb;padding:10px 0;font-size:13px}.email .body{padding-top:20px;font:15px/1.8 Georgia;color:#343027}.email strong{color:#29251e}
+.final-heart{font-size:60px;color:var(--gold);animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.15)}}
+footer{padding:25px;text-align:center;color:#8c806b;font:10px Arial;letter-spacing:2px}
+@media(max-width:650px){.charges,.gallery{grid-template-columns:1fr}.media img,.media video{height:300px}.top{font-size:8px;padding:14px 4%}h1{letter-spacing:-2px}}
+</style></head>
+<body>
+<div class="top"><span>AWAIS PRESENTS</span><span>RIYAN'S BIRTHDAY · 27 DEC</span></div><div class="progress" id="progress"></div>
+<main>
+<section class="page active center">
+ <div class="seal">✦</div><div class="kicker">A private birthday surprise</div>
+ <h1>RIYAN<br><span>NASEER</span></h1><div class="sub">27 DECEMBER · BIRTHDAY EDITION</div>
+ <div class="card"><p style="color:#e8d9bb">Assalam-o-Alaikum, Riyan!<br>Tumhare liye Awais ki taraf se aik chhota sa surprise hai.</p><p style="font-size:12px">Ready ho? Andar aao, birthday boy. 😎</p></div>
+ <button class="btn" onclick="go(1)">ENTER THE SURPRISE →</button>
+</section>
+<section class="page center">
+ <div class="eyebrow">PAGE 02 · DIL KI BAAT</div><h2>Oye Riyan! <em>Happy Birthday!</em> 🎂</h2>
+ <p>Sab se pehle bohat bohat happy birthday, yaar! Allah tumhein hamesha khush rakhe, sehat de aur har kaam mein kamyabi de.</p>
+ <div class="charges">
+  <div class="charge"><b>ILZAAM 01 😂</b><p>LLB parh kar bhi apni harkaton ka case khud haar jana.</p></div>
+  <div class="charge"><b>ILZAAM 02 😭</b><p>Awais ki cheesy baatein sunna aur phir bhi dosti na torna.</p></div>
+  <div class="charge"><b>ILZAAM 03 🎭</b><p>Chhoti si baat ko full drama bana dena.</p></div>
+  <div class="charge"><b>ILZAAM 04 🏆</b><p>Itna purana dost ban jana ke ab return ya exchange bhi nahi ho sakta.</p></div>
+ </div>
+ <p style="color:var(--gold)">Court ka faisla: Riyan ko lifetime dosti ki saza sunai jati hai! ⚖️</p>
+ <button class="btn secondary" onclick="go(0)">← BACK</button><button class="btn" onclick="go(2)">CHALO YADEIN DEKHTE HAIN →</button>
+</section>
+<section class="page center">
+ <div class="eyebrow">PAGE 03 · MEMORY GALLERY</div><h2>Yaadein <em>hamari</em> ❤️</h2><p>Kuch moments ki explanation nahi hoti. Bas yaad rehte hain. Camera ne bhi kuch saboot sambhal kar rakhe hain. 😂</p>
+ <div class="gallery">
+  <figure class="media"><img src="assets/Riyan and Awais.jpeg" alt="Awais and Riyan"><figcaption>AWAIS + RIYAN</figcaption></figure>
+  <figure class="media"><video controls autoplay muted loop playsinline preload="auto"><source src="assets/riyan and awais at 10.56.48 PM.mp4" type="video/mp4"></video><figcaption>RIYAN IN ACTION 😂</figcaption></figure>
+  <figure class="media"><img src="assets/Riyan naseer.jpeg" alt="Riyan Naseer"><figcaption>BIRTHDAY BOY · RIYAN</figcaption></figure>
+  <figure class="media"><video controls autoplay muted loop playsinline preload="auto"><source src="assets/riyan at 10.56.47 PM.mp4" type="video/mp4"></video><figcaption>ANOTHER CLASSIC MOMENT</figcaption></figure>
+ </div><p style="font-size:12px">Videos muted autoplay par hain. Sound ke liye speaker icon dabana. Browser autoplay ko block bhi kar sakta hai.</p>
+ <button class="btn secondary" onclick="go(1)">← BACK</button><button class="btn" onclick="go(3)">NEXT: A MESSAGE FROM AWAIS →</button>
+</section>
+<section class="page center">
+ <div class="eyebrow">PAGE 04 · NEW MESSAGE RECEIVED</div><h2>A little <em>email</em> for you ✉️</h2>
+ <div class="email">
+  <div class="line"><strong>From:</strong> Awais</div><div class="line"><strong>To:</strong> Riyan Naseer</div><div class="line"><strong>Subject:</strong> Happy Birthday, mere bhai! 🎂</div>
+  <div class="body">Yaar Riyan,<br><br>Bohat bohat happy birthday! ❤️ Allah tumhari zindagi khushiyon, sehat, sukoon aur kamyabi se bhar de. Tum apne goals achieve karo aur life mein bohat aage jao.<br><br>Humari random baatein, cheesy jokes aur funny moments hamesha yaad rahenge. Aise hi haste raho aur apni legendary harkatein jaari rakho. 😂<br><br>Dost bohat milte hain, lekin har dost ke saath aisi memories nahi banti.<br><br>Enjoy your day, brother. Bohat saari duaen!<br><br><strong>— Awais</strong></div>
+ </div>
+ <button class="btn secondary" onclick="go(2)">← BACK</button><button class="btn" onclick="go(4)">LAST SURPRISE →</button>
+</section>
+<section class="page center">
+ <div class="final-heart">♥</div><div class="eyebrow">PAGE 05 · CASE CLOSED</div><h1 style="font-size:clamp(42px,8vw,76px)">THANK YOU,<br><span>RIYAN!</span></h1>
+ <p>Birthday enjoy karo, bhai! Allah tumhein hamesha kamyab aur khush rakhe.</p><p style="color:var(--gold)">Made with friendship, memories & a little bit of roasting.<br>— Awais</p>
+ <button class="btn" onclick="location.reload()">WATCH AGAIN ↻</button>
+</section>
+</main><footer>27 DECEMBER · A SURPRISE FROM AWAIS</footer>
+<script>
+let current=0;const pages=[...document.querySelectorAll('.page')];
+function go(n){pages[current].classList.remove('active');current=n;pages[current].classList.add('active');document.getElementById('progress').style.width=((current+1)/pages.length*100)+'%';window.scrollTo({top:0,behavior:'smooth'});pages[current].querySelectorAll('video').forEach(v=>{v.muted=true;let p=v.play();if(p&&p.catch)p.catch(()=>{});});}
+document.getElementById('progress').style.width=(1/pages.length*100)+'%';
+</script></body></html>
